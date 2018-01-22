@@ -1,10 +1,13 @@
 Global variables are initialized in all(pages, tags) templates
 
-## `site` global site data
+## `site` global website settings
 
-site.logo array 
-site.logo.type string 'image' or 'text'
-site.logo.text string site name
+`$site.logo` - `array` containing information about logo settings
+
+`$site.logo.type` - `string` containing either "image" or "text" value, represents type of the logo
+
+`$site.logo.text` - `string` containing text logotype value to display on page
+
 site.logo.text_font string selected font name
 site.logo.text_size string selected font size
 site.logo.text_color string selected font color
