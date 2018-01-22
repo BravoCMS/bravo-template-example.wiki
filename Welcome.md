@@ -6,4 +6,4 @@ Template uses smarty syntax. [Smarty Documentation](https://www.smarty.net/docs/
 
 ## Variables reference
 
-1. Global variables
+1. [Global variables](Global-variables)
